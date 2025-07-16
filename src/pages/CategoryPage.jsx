@@ -8,7 +8,7 @@ const subcategoriesMap = {
   clothes: ['men', 'women', 'children'],
   jewellery: ['men', 'women', 'children'],
   accessories: ['men', 'women', 'children'],
-  electronics: ['mobiles', 'laptops', 'tv'], // ✅ Added TV
+  electronics: ['mobiles', 'laptops', 'tv'], 
   footwear: ['men', 'women', 'children'],
   decor: ['wall art', 'furniture'],
 };

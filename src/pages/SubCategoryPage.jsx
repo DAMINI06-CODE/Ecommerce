@@ -18,7 +18,7 @@ export default function SubCategoryPage() {
     const loadProducts = async () => {
       const localData = localProducts?.[main]?.[sub] || [];
 
-      // ✅ Use local data for applicable categories
+      // ✅ local data for applicable categories
       const filtered = showFitTabs
         ? localData.filter((p) => p.fit === fit)
         : localData;
